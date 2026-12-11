@@ -62,3 +62,7 @@ footer { color: var(--muted); font-size: 0.9rem; text-align: center; margin-top:
 .nav a[aria-current="page"] { color: var(--deep); background: var(--gold); }
 html { scroll-padding-top: 70px; }
 @media (max-width: 480px) { .nav a { padding: 6px 10px; } }
+/* COMING SOON cards: a little quieter than the released games, with a tag where the Play button will go */
+.soon { opacity: 0.85; }
+.soon h3 { font-size: 1.15rem; }
+.tag { margin-top: auto; padding: 8px 14px; border-radius: 10px; border: 1px dashed var(--gold); color: var(--gold); text-align: center; font-weight: 700; }
