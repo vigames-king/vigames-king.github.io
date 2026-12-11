@@ -1,4 +1,5 @@
 /* VI Games website: gold on deep blue, like the games */
+/* After changing this file, raise the ?v= number on the style.css link in index.html and privacy.html, so phones fetch the new copy instead of a saved one */
 /* Saira, the games' font (free to use: Saira-OFL.txt). Kept on this site, not loaded from Google */
 @font-face {
 	font-family: "Saira";
